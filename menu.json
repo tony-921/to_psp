@@ -1,0 +1,12 @@
+[
+  { "label": "Home", "href": "#home" },
+  {
+    "label": "Services",
+    "href": "#services",
+    "children": [
+      { "label": "Web Design", "href": "#web-design" },
+      { "label": "Consulting", "href": "#consulting" }
+    ]
+  },
+  { "label": "Contact", "href": "#contact" }
+]
